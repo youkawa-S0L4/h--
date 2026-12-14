@@ -1,0 +1,1456 @@
+{
+  "categories": [
+    {
+      "id": "all",
+      "name": "Tất cả",
+      "icon": "🔥"
+    },
+    {
+      "id": "ntr",
+      "name": "NTR / Netorare",
+      "icon": "💔"
+    },
+    {
+      "id": "scat",
+      "name": "Scat",
+      "icon": "💩"
+    },
+    {
+      "id": "gangbang",
+      "name": "Gangbang / DP",
+      "icon": "👥"
+    },
+    {
+      "id": "vanilla",
+      "name": "Vanilla",
+      "icon": "🌸"
+    },
+    {
+      "id": "3d",
+      "name": "3D / CG",
+      "icon": "🖥️"
+    },
+    {
+      "id": "anime",
+      "name": "Hentai Anime",
+      "icon": "🎬"
+    }
+  ],
+  "types": [
+    {
+      "id": "all",
+      "name": "Tất cả loại"
+    },
+    {
+      "id": "manga",
+      "name": "Manga / Doujin"
+    },
+    {
+      "id": "video",
+      "name": "Video / Anime"
+    },
+    {
+      "id": "official",
+      "name": "Official (trả phí)"
+    },
+    {
+      "id": "image",
+      "name": "Imageboard"
+    }
+  ],
+  "langs": [
+    {
+      "id": "all",
+      "name": "Tất cả ngôn ngữ"
+    },
+    {
+      "id": "viet",
+      "name": "🇻🇳 Vietsub"
+    },
+    {
+      "id": "eng",
+      "name": "🇬🇧 English"
+    },
+    {
+      "id": "raw",
+      "name": "🇯🇵 Raw / Nhật"
+    },
+    {
+      "id": "multi",
+      "name": "Multi"
+    }
+  ],
+  "sites": [
+    {
+      "name": "HentaiZ (hentaiz2.com)",
+      "url": "https://hentaiz2.com/",
+      "desc": "Kho phim anime hentai Vietsub Full HD lớn",
+      "tags": [
+        "all",
+        "anime",
+        "ntr",
+        "gangbang"
+      ],
+      "type": "video",
+      "lang": "viet",
+      "featured": true
+    },
+    {
+      "name": "HentaiZet",
+      "url": "https://hentaizet.com/",
+      "desc": "Hentai Vietsub mirror / liên quan HentaiZ",
+      "tags": [
+        "all",
+        "anime",
+        "ntr"
+      ],
+      "type": "video",
+      "lang": "viet"
+    },
+    {
+      "name": "HentaiVietZ",
+      "url": "https://hentaivietz.com/",
+      "desc": "Phim hentai Vietsub Full HD",
+      "tags": [
+        "all",
+        "anime",
+        "ntr",
+        "gangbang"
+      ],
+      "type": "video",
+      "lang": "viet"
+    },
+    {
+      "name": "iHentaiZ",
+      "url": "https://ihentaiz.net/",
+      "desc": "Hentai Vietsub mới cập nhật",
+      "tags": [
+        "all",
+        "anime",
+        "ntr"
+      ],
+      "type": "video",
+      "lang": "viet"
+    },
+    {
+      "name": "HentaiZ.bot",
+      "url": "https://hentaiz.bot/",
+      "desc": "Thư viện hentai Vietsub",
+      "tags": [
+        "all",
+        "anime",
+        "ntr",
+        "gangbang"
+      ],
+      "type": "video",
+      "lang": "viet"
+    },
+    {
+      "name": "HentaiVN / HentaiVNX",
+      "url": "https://hentaivnx.com/",
+      "desc": "Đọc truyện hentai Vietsub / không che",
+      "tags": [
+        "all",
+        "ntr",
+        "vanilla"
+      ],
+      "type": "manga",
+      "lang": "viet",
+      "featured": true
+    },
+    {
+      "name": "ViHentai",
+      "url": "https://vihentai.com/",
+      "desc": "Truyện hentai 18+ không quảng cáo",
+      "tags": [
+        "all",
+        "ntr",
+        "vanilla"
+      ],
+      "type": "manga",
+      "lang": "viet"
+    },
+    {
+      "name": "nhentai",
+      "url": "https://nhentai.net",
+      "desc": "Kho doujin / manga lớn nhất thế giới",
+      "tags": [
+        "all",
+        "ntr",
+        "scat",
+        "gangbang",
+        "vanilla"
+      ],
+      "type": "manga",
+      "lang": "eng",
+      "featured": true
+    },
+    {
+      "name": "e-hentai / ExHentai",
+      "url": "https://e-hentai.org",
+      "desc": "Gallery chất lượng cao, tag cực nhiều",
+      "tags": [
+        "all",
+        "ntr",
+        "scat",
+        "gangbang",
+        "3d"
+      ],
+      "type": "manga",
+      "lang": "eng",
+      "featured": true
+    },
+    {
+      "name": "hanime.tv",
+      "url": "https://hanime.tv",
+      "desc": "Hentai anime streaming English",
+      "tags": [
+        "all",
+        "anime",
+        "ntr",
+        "gangbang"
+      ],
+      "type": "video",
+      "lang": "eng",
+      "featured": true
+    },
+    {
+      "name": "Hentai2Read",
+      "url": "https://hentai2read.com",
+      "desc": "Đọc manga online English mượt",
+      "tags": [
+        "all",
+        "ntr",
+        "vanilla"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "Hitomi.la",
+      "url": "https://hitomi.la",
+      "desc": "Nhiều gallery, tải nhanh",
+      "tags": [
+        "all",
+        "ntr",
+        "scat",
+        "3d"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "Tsumino",
+      "url": "https://www.tsumino.com",
+      "desc": "Giao diện đẹp, nhiều tag",
+      "tags": [
+        "all",
+        "ntr",
+        "vanilla"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "Hentai Fox",
+      "url": "https://hentaifox.com",
+      "desc": "Đọc nhanh, mobile friendly",
+      "tags": [
+        "all",
+        "ntr",
+        "gangbang"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "Rule34.xxx",
+      "url": "https://rule34.xxx",
+      "desc": "Imageboard lớn (art + 3D)",
+      "tags": [
+        "all",
+        "scat",
+        "3d"
+      ],
+      "type": "image",
+      "lang": "eng"
+    },
+    {
+      "name": "Hentai Haven",
+      "url": "https://hentaihaven.xxx",
+      "desc": "Hentai video streaming classic",
+      "tags": [
+        "all",
+        "anime",
+        "ntr"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "MuchoHentai",
+      "url": "https://muchohentai.com",
+      "desc": "Hentai video English",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "HentaiGasm",
+      "url": "https://hentaigasm.com",
+      "desc": "Hentai video archive",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "3Hentai",
+      "url": "https://3hentai.net",
+      "desc": "Hentai manga reader",
+      "tags": [
+        "all",
+        "ntr",
+        "vanilla"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "IMHentai",
+      "url": "https://imhentai.xxx",
+      "desc": "Mirror nhanh nhiều gallery",
+      "tags": [
+        "all",
+        "ntr",
+        "scat",
+        "gangbang"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "HentaiHere",
+      "url": "https://hentaihere.com",
+      "desc": "Nhiều series cập nhật đều",
+      "tags": [
+        "all",
+        "ntr",
+        "vanilla"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "DLsite (Maniax)",
+      "url": "https://www.dlsite.com/maniax",
+      "desc": "Mua dojin chính thức Nhật – chất lượng cao",
+      "tags": [
+        "all",
+        "ntr",
+        "scat",
+        "3d"
+      ],
+      "type": "official",
+      "lang": "raw",
+      "featured": true
+    },
+    {
+      "name": "Fanza / DMM Doujin",
+      "url": "https://www.dmm.co.jp/dc/doujin/",
+      "desc": "Nền tảng chính thức lớn nhất Nhật",
+      "tags": [
+        "all",
+        "ntr",
+        "scat",
+        "anime"
+      ],
+      "type": "official",
+      "lang": "raw",
+      "featured": true
+    },
+    {
+      "name": "Fantia",
+      "url": "https://fantia.jp",
+      "desc": "Hỗ trợ artist Nhật (subscription)",
+      "tags": [
+        "all",
+        "ntr",
+        "scat",
+        "3d"
+      ],
+      "type": "official",
+      "lang": "raw"
+    },
+    {
+      "name": "Ci-en",
+      "url": "https://ci-en.dlsite.com",
+      "desc": "Nền tảng hỗ trợ creator Nhật",
+      "tags": [
+        "all",
+        "ntr",
+        "scat"
+      ],
+      "type": "official",
+      "lang": "raw"
+    },
+    {
+      "name": "Pixiv (R-18)",
+      "url": "https://www.pixiv.net",
+      "desc": "Art & doujin Nhật (cần login xem R-18)",
+      "tags": [
+        "all",
+        "ntr",
+        "scat",
+        "3d"
+      ],
+      "type": "image",
+      "lang": "raw"
+    },
+    {
+      "name": "Nijie",
+      "url": "https://nijie.info",
+      "desc": "Imageboard Nhật thiên về adult",
+      "tags": [
+        "all",
+        "ntr",
+        "scat"
+      ],
+      "type": "image",
+      "lang": "raw"
+    },
+    {
+      "name": "Hentai Hand",
+      "url": "https://hentaihand.com",
+      "desc": "Manga reader English",
+      "tags": [
+        "all",
+        "ntr",
+        "vanilla"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "Pururin",
+      "url": "https://pururin.to",
+      "desc": "Doujin reader",
+      "tags": [
+        "all",
+        "ntr",
+        "vanilla"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "Simply Hentai",
+      "url": "https://www.simply-hentai.com",
+      "desc": "Hentai video + manga",
+      "tags": [
+        "all",
+        "anime",
+        "ntr"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "XAnimePorn",
+      "url": "https://xanimeporn.com",
+      "desc": "Hentai video",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "HentaiStream",
+      "url": "https://hentaistream.tv",
+      "desc": "Streaming hentai anime",
+      "tags": [
+        "all",
+        "anime",
+        "ntr"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "AnimeIDHentai",
+      "url": "https://animeidhentai.com",
+      "desc": "Hentai anime English",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "Hentai.tv",
+      "url": "https://hentai.tv",
+      "desc": "Hentai streaming",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "Rule34 Video",
+      "url": "https://rule34video.com",
+      "desc": "Video từ Rule34",
+      "tags": [
+        "all",
+        "3d",
+        "scat"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "Kemono",
+      "url": "https://kemono.cr",
+      "desc": "Archive từ Patreon / Fanbox / Fantia",
+      "tags": [
+        "all",
+        "ntr",
+        "scat",
+        "3d"
+      ],
+      "type": "manga",
+      "lang": "multi"
+    },
+    {
+      "name": "Coomer",
+      "url": "https://coomer.su",
+      "desc": "Archive OnlyFans / Fansly (có hentai artist)",
+      "tags": [
+        "all",
+        "3d"
+      ],
+      "type": "image",
+      "lang": "multi"
+    },
+    {
+      "name": "nHentai.net",
+      "url": "https://nhentai.net",
+      "desc": "Largest free doujin archive",
+      "tags": [
+        "all",
+        "ntr",
+        "scat",
+        "gangbang",
+        "vanilla"
+      ],
+      "type": "manga",
+      "lang": "eng",
+      "featured": true
+    },
+    {
+      "name": "e-Hentai",
+      "url": "https://e-hentai.org",
+      "desc": "High quality galleries + tags",
+      "tags": [
+        "all",
+        "ntr",
+        "scat",
+        "gangbang",
+        "3d"
+      ],
+      "type": "manga",
+      "lang": "eng",
+      "featured": true
+    },
+    {
+      "name": "ExHentai",
+      "url": "https://exhentai.org",
+      "desc": "e-Hentai sad panda (account needed)",
+      "tags": [
+        "all",
+        "ntr",
+        "scat",
+        "gangbang",
+        "3d"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "HentaiFox",
+      "url": "https://hentaifox.com",
+      "desc": "Mobile friendly reader",
+      "tags": [
+        "all",
+        "ntr",
+        "gangbang"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "HentaiHand",
+      "url": "https://hentaihand.com",
+      "desc": "English manga reader",
+      "tags": [
+        "all",
+        "ntr",
+        "vanilla"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "Simply-Hentai",
+      "url": "https://www.simply-hentai.com",
+      "desc": "Manga + video mix",
+      "tags": [
+        "all",
+        "anime",
+        "ntr"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "HentaiRead",
+      "url": "https://hentairead.com",
+      "desc": "Large English collection",
+      "tags": [
+        "all",
+        "ntr",
+        "vanilla"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "NineHentai",
+      "url": "https://9hentai.to",
+      "desc": "Manga reader alternative",
+      "tags": [
+        "all",
+        "ntr",
+        "vanilla"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "HentaiEra",
+      "url": "https://hentaiera.com",
+      "desc": "Gallery style reader",
+      "tags": [
+        "all",
+        "ntr",
+        "scat"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "AsmHentai",
+      "url": "https://asmhentai.com",
+      "desc": "Doujin & manga",
+      "tags": [
+        "all",
+        "ntr",
+        "vanilla"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "HentaiWebtoon",
+      "url": "https://hentaiwebtoon.com",
+      "desc": "Webtoon style hentai",
+      "tags": [
+        "all",
+        "ntr",
+        "vanilla"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "MultPorn",
+      "url": "https://multporn.net",
+      "desc": "Comics + hentai mix",
+      "tags": [
+        "all",
+        "ntr",
+        "3d"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "AllPornComic",
+      "url": "https://allporncomic.com",
+      "desc": "Comics aggregator",
+      "tags": [
+        "all",
+        "ntr"
+      ],
+      "type": "manga",
+      "lang": "eng"
+    },
+    {
+      "name": "Rule34Video",
+      "url": "https://rule34video.com",
+      "desc": "Rule34 videos",
+      "tags": [
+        "all",
+        "3d",
+        "scat"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "HentaiPrime",
+      "url": "https://hentaiprime.com",
+      "desc": "Hentai video site",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "UnderHentai",
+      "url": "https://underhentai.net",
+      "desc": "Hentai streaming",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "HentaiPlay",
+      "url": "https://hentaiplay.net",
+      "desc": "Hentai video player",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "AnimeHentai.tv",
+      "url": "https://animehentai.tv",
+      "desc": "Anime hentai streaming",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "HentaiFreak",
+      "url": "https://hentaifreak.org",
+      "desc": "Hentai video",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "Oppai.Stream",
+      "url": "https://oppai.stream",
+      "desc": "Hentai streaming",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "Gelbooru",
+      "url": "https://gelbooru.com",
+      "desc": "Anime imageboard",
+      "tags": [
+        "all",
+        "3d"
+      ],
+      "type": "image",
+      "lang": "eng"
+    },
+    {
+      "name": "Danbooru",
+      "url": "https://danbooru.donmai.us",
+      "desc": "High quality tagged art",
+      "tags": [
+        "all",
+        "3d"
+      ],
+      "type": "image",
+      "lang": "eng"
+    },
+    {
+      "name": "Sankaku Complex",
+      "url": "https://chan.sankakucomplex.com",
+      "desc": "Huge tagged imageboard",
+      "tags": [
+        "all",
+        "ntr",
+        "3d"
+      ],
+      "type": "image",
+      "lang": "eng"
+    },
+    {
+      "name": "Yande.re",
+      "url": "https://yande.re",
+      "desc": "High quality anime images",
+      "tags": [
+        "all"
+      ],
+      "type": "image",
+      "lang": "eng"
+    },
+    {
+      "name": "Konachan",
+      "url": "https://konachan.com",
+      "desc": "Wallpaper quality art",
+      "tags": [
+        "all"
+      ],
+      "type": "image",
+      "lang": "eng"
+    },
+    {
+      "name": "e621",
+      "url": "https://e621.net",
+      "desc": "Furry imageboard",
+      "tags": [
+        "all",
+        "3d"
+      ],
+      "type": "image",
+      "lang": "eng"
+    },
+    {
+      "name": "Nozomi.la",
+      "url": "https://nozomi.la",
+      "desc": "Image aggregator",
+      "tags": [
+        "all",
+        "3d"
+      ],
+      "type": "image",
+      "lang": "eng"
+    },
+    {
+      "name": "HentaiTVN",
+      "url": "https://hentaitvn.net/",
+      "desc": "Đọc truyện hentai Vietsub",
+      "tags": [
+        "all",
+        "ntr",
+        "vanilla"
+      ],
+      "type": "manga",
+      "lang": "viet"
+    },
+    {
+      "name": "VinaHentai",
+      "url": "https://vinahentai.asia/",
+      "desc": "Truyện hentai Vietsub",
+      "tags": [
+        "all",
+        "ntr"
+      ],
+      "type": "manga",
+      "lang": "viet"
+    },
+    {
+      "name": "HentaiCB",
+      "url": "https://hentaicb.pro/",
+      "desc": "Truyện hentai tiếng Việt",
+      "tags": [
+        "all",
+        "ntr",
+        "vanilla"
+      ],
+      "type": "manga",
+      "lang": "viet"
+    },
+    {
+      "name": "HentaiCube",
+      "url": "https://hentaicube.net/",
+      "desc": "Truyện hentai Vietsub",
+      "tags": [
+        "all",
+        "ntr"
+      ],
+      "type": "manga",
+      "lang": "viet"
+    },
+    {
+      "name": "LXManga",
+      "url": "https://lxmanga.net/",
+      "desc": "Truyện tranh 18+ Việt",
+      "tags": [
+        "all",
+        "ntr",
+        "vanilla"
+      ],
+      "type": "manga",
+      "lang": "viet"
+    },
+    {
+      "name": "SayHentai",
+      "url": "https://sayhentai.vip/",
+      "desc": "Hentai Vietsub",
+      "tags": [
+        "all",
+        "anime",
+        "ntr"
+      ],
+      "type": "video",
+      "lang": "viet"
+    },
+    {
+      "name": "HentaiXX",
+      "url": "https://hentaixx.top/",
+      "desc": "Phim hentai Vietsub",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "viet"
+    },
+    {
+      "name": "DLsite Maniax",
+      "url": "https://www.dlsite.com/maniax",
+      "desc": "Official Japanese doujin shop",
+      "tags": [
+        "all",
+        "ntr",
+        "scat",
+        "3d"
+      ],
+      "type": "official",
+      "lang": "raw",
+      "featured": true
+    },
+    {
+      "name": "Fanza Doujin (DMM)",
+      "url": "https://www.dmm.co.jp/dc/doujin/",
+      "desc": "Largest official Japanese platform",
+      "tags": [
+        "all",
+        "ntr",
+        "scat",
+        "anime"
+      ],
+      "type": "official",
+      "lang": "raw",
+      "featured": true
+    },
+    {
+      "name": "Pixiv",
+      "url": "https://www.pixiv.net",
+      "desc": "Japanese art (R-18 needs login)",
+      "tags": [
+        "all",
+        "ntr",
+        "scat",
+        "3d"
+      ],
+      "type": "image",
+      "lang": "raw"
+    },
+    {
+      "name": "Fanbox (Pixiv)",
+      "url": "https://www.fanbox.cc",
+      "desc": "Pixiv creator support",
+      "tags": [
+        "all",
+        "ntr",
+        "3d"
+      ],
+      "type": "official",
+      "lang": "raw"
+    },
+    {
+      "name": "DMM Games / Adult",
+      "url": "https://www.dmm.co.jp",
+      "desc": "Japanese adult games & video",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "official",
+      "lang": "raw"
+    },
+    {
+      "name": "Getchu",
+      "url": "https://www.getchu.com",
+      "desc": "Japanese doujin & game shop",
+      "tags": [
+        "all",
+        "ntr"
+      ],
+      "type": "official",
+      "lang": "raw"
+    },
+    {
+      "name": "Toranoana",
+      "url": "https://www.toranoana.jp",
+      "desc": "Major Japanese doujin shop",
+      "tags": [
+        "all",
+        "ntr",
+        "scat"
+      ],
+      "type": "official",
+      "lang": "raw"
+    },
+    {
+      "name": "Melonbooks",
+      "url": "https://www.melonbooks.co.jp",
+      "desc": "Popular Japanese doujin store",
+      "tags": [
+        "all",
+        "ntr",
+        "scat"
+      ],
+      "type": "official",
+      "lang": "raw"
+    },
+    {
+      "name": "BOOTH (Pixiv)",
+      "url": "https://booth.pm",
+      "desc": "Creator shop (many R-18)",
+      "tags": [
+        "all",
+        "ntr",
+        "3d"
+      ],
+      "type": "official",
+      "lang": "raw"
+    },
+    {
+      "name": "E-Hentai Archives",
+      "url": "https://e-hentai.org",
+      "desc": "Same as e-hentai (multi language tags)",
+      "tags": [
+        "all",
+        "ntr",
+        "scat"
+      ],
+      "type": "manga",
+      "lang": "multi"
+    },
+    {
+      "name": "HentaiFoundry",
+      "url": "https://www.hentai-foundry.com",
+      "desc": "Artist community",
+      "tags": [
+        "all",
+        "3d"
+      ],
+      "type": "image",
+      "lang": "eng"
+    },
+    {
+      "name": "Fakku",
+      "url": "https://www.fakku.net",
+      "desc": "Official English doujin (paid)",
+      "tags": [
+        "all",
+        "ntr",
+        "vanilla"
+      ],
+      "type": "official",
+      "lang": "eng"
+    },
+    {
+      "name": "Irodori Comics",
+      "url": "https://irodoricomics.com",
+      "desc": "Official English translations",
+      "tags": [
+        "all",
+        "ntr",
+        "vanilla"
+      ],
+      "type": "official",
+      "lang": "eng"
+    },
+    {
+      "name": "ProjectHentai",
+      "url": "https://projecthentai.com",
+      "desc": "Hentai links aggregator",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "HentaiForce",
+      "url": "https://hentaiforce.net",
+      "desc": "Hentai downloads",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "Nyaa (Hentai)",
+      "url": "https://nyaa.si",
+      "desc": "Torrent (search hentai)",
+      "tags": [
+        "all",
+        "anime",
+        "ntr"
+      ],
+      "type": "video",
+      "lang": "multi"
+    },
+    {
+      "name": "Sukebei Nyaa",
+      "url": "https://sukebei.nyaa.si",
+      "desc": "Adult torrent tracker",
+      "tags": [
+        "all",
+        "anime",
+        "ntr",
+        "3d"
+      ],
+      "type": "video",
+      "lang": "multi"
+    },
+    {
+      "name": "Anime-Sharing",
+      "url": "https://www.anime-sharing.com",
+      "desc": "Forum with hentai releases",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "HongFire",
+      "url": "https://www.hongfire.com",
+      "desc": "Old school adult anime forum",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "HentaiMama",
+      "url": "https://hentaimama.io",
+      "desc": "Hentai video streaming",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "HentaiCity",
+      "url": "https://www.hentai.city",
+      "desc": "Hentai video",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "HentaiWorld",
+      "url": "https://hentaiworld.tv",
+      "desc": "Hentai streaming",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "AnimePorno",
+      "url": "https://animeporno.xxx",
+      "desc": "Anime porn videos",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "HentaiZone",
+      "url": "https://hentaizone.xyz",
+      "desc": "Hentai collection",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "HentaiClap",
+      "url": "https://hentaiclap.com",
+      "desc": "Hentai videos",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "Pornography",
+      "url": "https://pornography.com",
+      "desc": "Has hentai section",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "XVideos (Hentai)",
+      "url": "https://www.xvideos.com/?k=hentai",
+      "desc": "Search hentai on XVideos",
+      "tags": [
+        "all",
+        "anime",
+        "3d"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "Pornhub (Hentai)",
+      "url": "https://www.pornhub.com/video/search?search=hentai",
+      "desc": "Hentai on Pornhub",
+      "tags": [
+        "all",
+        "anime",
+        "3d"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "XNxx (Hentai)",
+      "url": "https://www.xnxx.com/search/hentai",
+      "desc": "Hentai search",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "Hentai.tv Mirror",
+      "url": "https://hentai.tv",
+      "desc": "Streaming mirror",
+      "tags": [
+        "all",
+        "anime"
+      ],
+      "type": "video",
+      "lang": "eng"
+    },
+    {
+      "name": "JAVLibrary (related)",
+      "url": "https://www.javlibrary.com",
+      "desc": "JAV database (sometimes linked)",
+      "tags": [
+        "all"
+      ],
+      "type": "video",
+      "lang": "eng"
+    }
+  ],
+  "today_suggestions": [
+    {
+      "title": "NTR cay nhất hôm nay",
+      "desc": "Vợ bị đụ nhiều lỗ trước mặt chồng",
+      "tags": [
+        "ntr",
+        "gangbang"
+      ],
+      "link": "https://nhentai.net/search/?q=ntr+gangbang"
+    },
+    {
+      "title": "Scat art đẹp",
+      "desc": "Artist vẽ xinh + dirty",
+      "tags": [
+        "scat"
+      ],
+      "link": "https://e-hentai.org/?f_search=scat+female"
+    },
+    {
+      "title": "Hentai anime NTR Vietsub",
+      "desc": "OVA cay có sub tiếng Việt",
+      "tags": [
+        "anime",
+        "ntr"
+      ],
+      "link": "https://hentaiz2.com/"
+    },
+    {
+      "title": "3D CG nặng – nhiều lỗ",
+      "desc": "Full color, double/triple penetration",
+      "tags": [
+        "3d",
+        "gangbang"
+      ],
+      "link": "https://e-hentai.org/?f_search=3d+group+double+penetration"
+    },
+    {
+      "title": "Danchi Tsuma classic",
+      "desc": "Vợ chung cư bị share",
+      "tags": [
+        "ntr",
+        "gangbang"
+      ],
+      "link": "https://nhentai.net/search/?q=danchi+tsuma"
+    },
+    {
+      "title": "Official dojin Nhật",
+      "desc": "Mua trên DLsite / Fanza",
+      "tags": [
+        "official"
+      ],
+      "link": "https://www.dlsite.com/maniax"
+    },
+    {
+      "title": "Vanilla êm dịu",
+      "desc": "Muốn nghỉ ngơi tâm hồn",
+      "tags": [
+        "vanilla"
+      ],
+      "link": "https://nhentai.net/search/?q=vanilla"
+    },
+    {
+      "title": "NTR + Scat combo",
+      "desc": "Cay + bẩn",
+      "tags": [
+        "ntr",
+        "scat"
+      ],
+      "link": "https://nhentai.net/search/?q=ntr+scat"
+    }
+  ],
+  "curated": [
+    {
+      "title": "NTR cay + nhiều lỗ",
+      "items": [
+        {
+          "name": "Ano Danchi no Tsuma-tachi",
+          "note": "Vợ chung cư bị share",
+          "link": "https://nhentai.net/search/?q=ano+danchi"
+        },
+        {
+          "name": "Netorareta Bakunyuu Tsuma",
+          "note": "Ngực khủng + group",
+          "link": "https://nhentai.net/search/?q=netorareta+bakunyuu"
+        },
+        {
+          "name": "Kare no Shiranai Himitsu",
+          "note": "OVA NTR khá nặng",
+          "link": "https://hanime.tv/search?q=kare+no+shiranai"
+        },
+        {
+          "name": "Otonari no Nie",
+          "note": "Nạn nhân nhà bên",
+          "link": "https://hentaiz2.com/"
+        },
+        {
+          "name": "Tsuma ga Kirei ni Natta Wake",
+          "note": "Vợ đẹp lên vì bị đụ",
+          "link": "https://nhentai.net/search/?q=tsuma+ga+kirei"
+        }
+      ]
+    },
+    {
+      "title": "Scat art đẹp",
+      "items": [
+        {
+          "name": "Hatoba Akane (SunsetPort)",
+          "note": "Nữ hoàng scat",
+          "link": "https://e-hentai.org/?f_search=hatoba+akane"
+        },
+        {
+          "name": "Seboi",
+          "note": "Nữ đẹp + toilet",
+          "link": "https://e-hentai.org/?f_search=seboi"
+        },
+        {
+          "name": "Bonsketch",
+          "note": "Cute nhưng bẩn",
+          "link": "https://e-hentai.org/?f_search=bonsketch"
+        },
+        {
+          "name": "GOLD DUST",
+          "note": "Story + gap mạnh",
+          "link": "https://e-hentai.org/?f_search=gold+dust"
+        }
+      ]
+    },
+    {
+      "title": "NTR Anime Vietsub",
+      "items": [
+        {
+          "name": "Otonari no Nie",
+          "note": "NTR hàng xóm",
+          "link": "https://hentaiz2.com/"
+        },
+        {
+          "name": "NTR Kishi",
+          "note": "Hiệp sĩ NTR",
+          "link": "https://hentaiz2.com/"
+        },
+        {
+          "name": "Netorareta Bakunyuu Tsuma-tachi",
+          "note": "Vợ ngực khủng",
+          "link": "https://hentaiz2.com/"
+        },
+        {
+          "name": "Kuroinu",
+          "note": "Gangbang cực nặng",
+          "link": "https://hentaiz2.com/"
+        }
+      ]
+    }
+  ]
+}
